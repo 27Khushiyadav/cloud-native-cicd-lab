@@ -48,4 +48,4 @@ jobs:
         with:
           context: .
           push: true
-          tags: ghcr.io/${{ github.repository_owner }}/cloud-native-cicd:latest
+          tags: ghcr.io/27khushiyadav/cloud-native-cicd:latest
